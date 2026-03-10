@@ -57,13 +57,25 @@
 
     <main class="container my-4">
       <h2>Pokemon</h2>
-      <div class="row">
+      <div class="row justify-content-center align-items-center">
         <div class="col-md-4">
-          <form>
-            <div class="mb-3"></div>
+          <form class="border rounded-3 p-4 shadow" id="poke-form">
+            <div class="mb-3">
+              <label class="form-label" for="nombre">Nombre del Pokemon</label>
+              <input
+                type="text"
+                name="nombre"
+                id="nombre"
+                class="form-control"
+                placeholder="Ej: Mewtwo"
+              />
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary">Buscar</button>
+            </div>
           </form>
         </div>
-        <div class="col-md-4"></div>
+        <div class="col-md-4" id="poke-container"></div>
       </div>
     </main>
   </body>
